@@ -1,0 +1,41 @@
+JSV COMMUNICATION — Pointage par QR code et suivi du personnel
+==============================================================
+HTML / CSS / JS + PHP — sans base de données (tout est dans le dossier data/)
+
+MISE EN LIGNE (InfinityFree, gratuit)
+1. Créez un compte sur infinityfree.com puis un site (sous-domaine gratuit ou votre domaine).
+2. Activez le SSL gratuit (HTTPS) dans le panneau : nécessaire pour l'appareil photo et la sécurité.
+3. Ouvrez le gestionnaire de fichiers et envoyez TOUT le contenu de ce dossier dans « htdocs ».
+4. Ouvrez votre site : c'est prêt. Rien à installer, aucune base à créer.
+
+COMPTE DU DG
+  Identifiant : dg
+  Mot de passe initial : dans le fichier config.local.php (fichier privé, jamais publié sur GitHub).
+  S'il n'existe pas, il est créé au premier lancement avec un mot de passe aléatoire :
+  ouvrez-le avec le gestionnaire de fichiers pour le lire.
+  → Changez le mot de passe dès la première connexion (Réglages).
+
+LE QR CODE À L'ENTRÉE (onglet « QR code » du DG)
+Option 1 — Affiche imprimée (la plus simple)
+1. Mettez d'abord le site EN LIGNE (pas « localhost » : les téléphones ne peuvent pas l'ouvrir).
+2. Onglet « QR code » > « Imprimer l'affiche (A4) », puis collez-la à l'entrée.
+3. Recommandé : au bureau, appuyez sur « Je suis au bureau : enregistrer sa position ».
+   Le pointage avec l'affiche ne marchera alors qu'à moins de 150 m du bureau (réglable).
+   (La localisation exige que le site soit en HTTPS.)
+Option 2 — Borne (code qui change toutes les 30 s, pas besoin de GPS)
+1. Ouvrez le « lien de la borne » sur un téléphone ou une tablette posé(e) à l'entrée, branché(e).
+
+Si l'affiche a circulé : « Créer une nouvelle affiche », puis réimprimez-la.
+
+FONCTIONNEMENT
+- Chacun crée son compte (page d'accueil) et reste connecté 30 jours sur son téléphone.
+- Après chaque scan, la personne appuie sur « Arrivée » ou « Départ » (heure du serveur). Heure d'arrivée attendue : 09:00 (réglable).
+- Chacun peut envoyer au DG autant d'observations qu'il veut dans « Ma journée », même après l'envoi de la fiche.
+- Un téléphone ne peut pointer que pour une seule personne par jour.
+- Compte rendu : « Enregistrer » = brouillon ; « Envoyer au DG » = fiche verrouillée.
+- Le DG voit les pointages en direct, lit les fiches, ajoute des observations (visibles par la personne),
+  peut rouvrir une fiche, corriger des heures, réinitialiser un mot de passe, exporter en Excel.
+
+SAUVEGARDE
+Toutes les données sont dans le dossier data/. Téléchargez-le de temps en temps.
+Ne supprimez jamais ce dossier.

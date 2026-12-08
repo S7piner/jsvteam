@@ -1,0 +1,13 @@
+# Données réelles (comptes, mots de passe chiffrés, clés secrètes, fiches du personnel)
+data/*
+!data/index.php
+
+# Mot de passe initial du DG (fichier privé)
+config.local.php
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
